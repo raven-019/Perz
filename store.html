@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <title>Store Page</title> 
+    </head>
+    <style>
+        body{
+            margin: 0;
+            font-family:'Courier New', 'time new romans';
+        }
+        .hamburger{
+            width: 35px;
+            padding: 15px;
+            position: relative;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger span{
+            display: block;
+            height: 4px;
+            background: #000;
+            margin: 6px 0;
+            transition: 0.3s ease;
+        }
+
+        .side-nav{
+            position: fixed;
+            top: 0;
+            left: -250px;
+            width: 250px;
+            height: 100%;
+            background-color: rgba(0,0,0,1);
+            transition: 0.9s;
+            padding-top: 80px;
+            font-weight: bold;
+        }
+        
+        .side-nav a{
+            display: block;
+            padding: 15px 25px;
+            color: #fff;
+            text-decoration: none;
+            font-family: "Courier-new";
+        }
+        .side-nav a:hover {
+            background: #333;
+        }
+
+        .side-nav.open{
+            left: 0;
+        }
+
+        .side-nav i{
+            font-size: 25px;
+            margin-right: 6px;
+        }
+
+        .hamburger.active span:nth-child(1){
+            background-color:#fff;
+            transform: rotate(45deg) translate(7px, 8px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            background-color: #fff;
+            transform: rotate(-45deg) translate(7px, -8px);
+        }
+        .top{
+            width: 100%;
+            min-height: 0.5cm;
+            padding: 8px;
+            display: flex;
+            justify-content: center;
+        }
+ 
+        .top input{
+            width: 100%;
+            height: 30px;
+            border-width: 3px;
+            border-radius: 20px;
+            padding-left: 10px;
+            font-weight: bold;
+            color:#000;
+            font-family: "cursive";
+        }
+
+        .top button{
+            border-radius: 20px;
+            width: 2cm;
+            background-color: #000;
+            color: #fff;
+            font-weight: bold;
+            margin-left: 4px;
+        }  
+
+        .top button:hover{
+            background-color:#534e4e;
+            cursor: pointer;
+        }
+        .left{
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            max-height: 1.5cm;
+        }
+
+        .nav{
+            width: 100%;
+            display: flex;
+            justify-content: right;
+            text-decoration: none;
+            margin-top: 20px;
+            align-items: right;
+            font-size: 20px;
+        } 
+
+        .nav i{
+            margin-left: 70px;
+            color: #000;
+            font-size: 23px;
+            margin-right: 4px
+        }
+
+        .hero{
+            display: flex;
+            justify-content: center;
+            object-fit: cover;
+            object-position: center;
+            width: 100%;
+            padding: 10px;
+        }
+
+        .hero img{
+            height: 5cm;
+            width: 3cm;
+            margin-right: 18px;
+            border-radius: 20px; 
+        }
+
+        .under{
+        background: rgba(0, 0, 0, 0.5)
+                    url("https://image.my/s/H1aeXTELZGzc");
+        height: 40vh;
+        padding-left : 10px;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        padding-top: 1px;
+        margin-top: 6px;
+        border-radius: 20px;
+    }
+
+        .part{
+            text-align: right;
+            font-family: "";
+            margin-right: 20px;
+        }
+
+        .part h3{
+            margin-top: 60px;
+        }
+
+        .part button{
+            color: #fff;
+            background-color: #000;
+            height: 40px;
+            border-width: 4px;
+            border-color: #fff;
+            border-radius: 10px;
+        }
+
+        .part button:hover{
+            background-color: #6b6464;
+        }
+
+        .hym{
+            display: flex;
+            justify-content: center;
+            object-fit: cover;
+            object-position: center;
+            width: 100%;
+            padding: 10px;
+        }
+
+        .hym img{
+            height: 5cm;
+            width: 3cm;
+            margin-right: 18px;
+            border-radius: 20px; 
+        }
+
+    </style>
+    <body>
+        <section class="">
+            <div class="left">
+                <div class="hamburger" onclick="toggleNav(this)">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                 </div>
+                 <div class="nav">
+                 <a href="home.html"><i class="fas fa-home"></i></a>
+                 <a href="account.html"><i class="fas fa-user"></i></a>
+                 <a href="about.html"><i class="fas fa-circle-info"></i></a>
+                 <a href="contact.html"><i class="fas fa-address-book"></i></a>
+                 </div>
+            </div>
+            
+            <nav class="side-nav" id="sideNav">
+                 <a href="help.html"><i class="fas fa-question"></i>Help</a>
+                 <a href="history.html"><i class="fas fa-home"></i>History</a>
+                 <a href="cart.html"><i class="fas fa-cart-shopping"></i>Cart</a>
+                 <a href="contact.html"><i class="fas fa-address-book"></i>Contact</a>
+            </nav>
+            </div>
+        </section>
+        <section class="top">
+            <input type="text" placeholder="Enter Search" id="searchBar">
+            <button onclick="search()">Search</button>
+        </section>
+        <section class="hero">
+            <div>
+                <img src="https://i.pinimg.com/736x/52/48/b0/5248b06b79ccaff1e37688fbd6d2ff64.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/fa/a1/b5/faa1b54a66f905804d517ea4836f292e.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/a8/fb/70/a8fb70c1c24359a592f4c4902b956a61.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/c6/77/ae/c677ae21b470884b904c9cf4831bcad3.jpg">
+                <p></p>
+            </div><div>
+                <img src="https://i.pinimg.com/736x/9e/2a/ce/9e2ace2e69bd03dd2f17398eabca3868.jpg">
+                <p></p>
+            </div>
+        </section>
+        <div>
+            <div class="under">
+                <h4 class="upperh4">PERZ-FASHION-HALL</h4>
+                <div class="part">
+                    <h5>---Summer Outfits----</h5>
+                    <h4>Stylish And Comfy</h4>
+                    <button onclick="showStall()">Check Out Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="hym">
+            <div>
+                <img src="https://i.pinimg.com/736x/52/48/b0/5248b06b79ccaff1e37688fbd6d2ff64.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/fa/a1/b5/faa1b54a66f905804d517ea4836f292e.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/a8/fb/70/a8fb70c1c24359a592f4c4902b956a61.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/c6/77/ae/c677ae21b470884b904c9cf4831bcad3.jpg">
+                <p></p>
+            </div><div>
+                <img src="https://i.pinimg.com/736x/9e/2a/ce/9e2ace2e69bd03dd2f17398eabca3868.jpg">
+                <p></p>
+            </div>
+            <div>
+                <img src="https://i.pinimg.com/736x/9e/2a/ce/9e2ace2e69bd03dd2f17398eabca3868.jpg">
+                <p></p>
+            </div>
+        </div>
+        </div>
+    </body>
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const sideNav = document.querySelector(".side-nav");
+
+        hamburger.addEventListener("click", () =>{
+            hamburger.classList.toggle("active");
+            sideNav.classList.toggle("open");
+        })
+    </script>
+</html>

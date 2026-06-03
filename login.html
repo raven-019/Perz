@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Signup</title>
+<style>
+    /* Basic reset and responsive layout */
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: rgb(133, 133, 158)
+                     url(https://i.pinimg.com/736x/28/61/13/2861139a47c525b36467e34f81ef09ad.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        object-fit: contain;
+    }
+
+    .container {
+        background: rgb(0,0,0,0.5);
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        width: 90%;
+        max-width: 600px;
+        transition: width 0.3s ease;
+        height: 70%;
+    }
+    .container h2{
+        color: #fff;
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #0e0be6;
+        font-family: 'Times New Roman';
+        font-size: 30px;
+    }
+
+    input[type="text"], input[type="password"], input[type="email"] {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+        transition: border-color 0.3s, color 0.3s;
+    }
+
+    /* Change text color when user types */
+    input:not(:placeholder-shown) {
+        border-color: #000;
+        color: #000; /* Text color changes when typing */
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #1703ce;
+        color: white;
+        font-weight: bold;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    button:hover {
+        background: #4d449c;
+    }
+
+    .toggle {
+        text-align: center;
+        margin-top: 10px;
+        cursor: pointer;
+        color: #007BFF;
+    }
+
+    .hidden {
+        display: none;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>PERZ FASHION HALL</h2>
+    <div id="loginForm">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <div class="toggle" onclick="showSignup()">Don't have an account? Sign Up</div>
+    </div>
+
+    <div id="signupForm" class="hidden">
+        <h2>Sign Up</h2>
+        <input type="text" id="signupUsername" placeholder="Username">
+        <input type="email" id="signupEmail" placeholder="Email">
+        <input type="password" id="signupPassword" placeholder="Password">
+        <button onclick="signup()">Sign Up</button>
+        <div class="toggle" onclick="showLogin()">Already have an account? Login</div>
+    </div>
+</div>
+
+<script>
+    // Toggle between login and signup
+    function showSignup() {
+        document.getElementById('loginForm').classList.add('hidden');
+        document.getElementById('signupForm').classList.remove('hidden');
+    }
+
+    function showLogin() {
+        document.getElementById('signupForm').classList.add('hidden');
+        document.getElementById('loginForm').classList.remove('hidden');
+    }
+
+    // Simulate login
+    function login() {
+        const email = document.getElementById('loginEmail').value;
+        const password = document.getElementById('loginPassword').value;
+        if(email && password) {
+            alert("Login successful! Rediecting to homepage...");
+            window.location.href = "home.html"; // Stimulated homepage
+        }
+        else {
+            alert("Please fill in all fields."); // Bounce back
+        }
+    }
+
+    // Simulate signup
+    function signup() {
+        const username = document.getElementById('signupUsername').value;
+        const email = document.getElementById('signupEmail').value;
+        const password = document.getElementById('signupPassword').value;
+        if(username && email && password) {
+            alert("Signup successful! Redirecting to homepage...");
+            window.location.href = "home.html"; // Simulated homepage
+        } else {
+            alert("Please fill in all fields.");
+        }
+    }
+
+    // Keep input text color after typing
+    const inputs = document.querySelectorAll('input');
+    inputs.forEach(input => {
+        input.addEventListener('input', () => {
+            input.style.color = '#007BFF'; // Keeps the color after typing
+        });
+    });
+</script>
+</body>
+</html>

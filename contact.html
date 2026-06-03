@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charss\et=" UTF-8">
+        <meta name="viewport" content="width=device-width, initial-sscale=1.0">
+        <link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        
+
+        <title>Contact Page</title>
+    </head>
+    <style>
+        /* Base */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  width: 100%;
+}
+
+/* Hamburger icon */
+.hamburger {
+  width: 30px;
+  padding: 15px;
+  cursor: pointer;
+  position: relative;
+  z-index: 1001;
+}
+
+.hamburger span{
+  display: block;
+  height: 4px;
+  background: #fff;
+  margin: 6px 0;
+  transition: 0.3s;
+}
+
+/* Animate hamburger to X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Side nav */
+.side-nav {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background: rgba(0,0,0,1.0);
+  padding-top: 80px;
+  transition: 0.9s;
+  font-weight: bold;
+}
+
+.side-nav a {
+  display: block;
+  padding: 15px 25px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.side-nav a:hover {
+  background: #333;
+}
+
+/* Show nav */
+.side-nav.open {
+  left: 0;
+}
+
+.side-nav i{
+  font-size: 25px;
+}
+
+.hero{
+  font-family:'Times New Roman';
+  display: block;
+  background: rgba(0,0,0,0.25)
+               url("https://i.pinimg.com/1200x/e8/b2/90/e8b290dbf74fd431ab74d38355cb0fa8.jpg");
+  min-height: 30vh;
+  max-height: 50vh;
+  background-position: center;
+  padding: 1cm;
+  text-align: center;
+  font-size: 50px;
+  object-fit: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: auto;
+}
+.hero p{
+  font-size: 20px;
+  color: #fff;
+}
+
+.down{
+  margin-left: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: baseline;
+  gap: 10px;
+  position:-webkit-sticky;
+  overflow: hidden;
+  max-width: 100%;
+  width: auto;
+} 
+form{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px; 
+  max-width: 200%;
+  width: auto;
+  padding: 20px
+}
+
+input{
+  height: 0.8cm;
+  width: 100%;
+  border-color: #fff;
+  border-width: 5px;
+  gap: 10px;
+  padding: 3px;
+  font-weight: bold;
+  background-color: #000;
+}
+
+input:not(:placeholder-shown){
+  color:#fff;
+}
+
+::placeholder{
+  color: #fff;
+  font-family: 'Times New Roman';
+}
+ </style>
+    <body>
+        <section>
+            <div class="hamburger" onclick="toggleNav(this)">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+             <nav id="sideNav" class="side-nav">
+                <a href="home.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+                <a href="store.html"><i class="fa-solid fa-shopping-cart"></i> Store</a>
+                <a href="account.html"><i class="fa-solid fa-user"></i> Account</a>
+            </nav>
+        </section>
+        <section class="hero">
+          <h2>CONTACT US</h2>
+          <p>We are ready to answer your questions and make ammendments to your desires. We also accept advices from anyone with insights to improve our services rendered and the state of this organization.</p>
+        </section>
+        <section class="down">
+          <div class="word">
+            <h3>You're welcome to contact us on our;</h3>
+            <P> <i class="fa-solid fa-email"></i>Email; <br /> perzfashionhall@gmail.com</P>
+            <p> <i class="fa fa-whatsapp"></i>Whatsapp; <br /> 09136309852 (PERZ)</p>
+            <P><i class=" fa fa-facebook"></i>Facebook; <br /> PerzIndustries</P>
+          </div>
+          <div class="form">
+            <form>
+              <input type="email" placeholder="Enter your email">
+              <input type="phone" placeholder="Input your phone number">
+              <input type="text" placeholder="Enter your location">
+              <input type="text"placeholder="Username">
+            </form>
+          </div>
+        </section>
+    </body>
+    <script>
+        const hamburger = document.querySelector(".hamburger");
+        const sideNav = document.querySelector(".side-nav");
+
+        hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        sideNav.classList.toggle("open");
+});
+
+    </script>
+</html>
+    

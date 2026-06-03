@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<head>
+<meta charset= 'UTF-8'>
+<meta name= 'viewport' content= 'width=device-width, initial-scale=1.0'>
+<title>HOME PAGE</title>
+<!-- Font Awsome Link -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<style>
+body{
+  background: rgb(0, 0, 0);
+  font-family: 'Times New Roman', Times, serif;
+  color: #fcf8f8;
+  font-weight: bold;
+  width: fit-content;
+  position: absolute;
+}
+nav{
+  border-radius: 18px;
+  margin-bottom: 7px;
+  background-color: #f5efef;
+  padding: 3px;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  gap: 70px;
+  position: static;
+}
+
+nav i{
+  padding: 5px;
+  font-size: 27px;
+}
+.hero{
+  background: rgba(0,0,0,0.25)
+            url("https://i.pinimg.com/1200x/d8/20/68/d8206835e100174a6affd66aa0c52f34.jpg");
+  padding: 10px 5px;
+  width: 100%;
+  margin-top: 2px;
+  margin-right: 0px;
+  height: 62vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  overflow: hidden;
+  object-fit: contain;
+  position: relative;
+} 
+.flex{
+  font-size: 20px;
+  display:flex;
+  justify-content: center;
+  height: 300px;
+  width: 100%;
+}
+.writeup{
+  margin-left: 10px;
+  font-family: "Tiktok Sans";
+  background-color: rgba(0,0,0,0.6);
+  max-width: 50%;
+  width: auto;
+  max-height: 30vh;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 9px;
+  gap: 10px;
+  margin-bottom: 3px;
+  overflow: auto;
+  font-size: 13px;
+}
+.img{
+  height:280px;
+  min-width: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+.img img{
+  max-width: 40%;
+  max-height: 700px;
+  width: auto;
+  height: 200px;
+  display: block;
+  margin-left: 6px;
+  object-fit: cover;
+  align-content: center;
+  border-radius: 10px;
+}
+.button{
+  display: flex;
+  justify-content: center;
+  height: 67px;
+  gap: 15px;
+}
+.button button{
+  background-color: #ccae4cff;
+  padding: 8px;
+  font-weight: bold;
+  color: #ffffff;
+  font-size: 20px;
+  border-radius: 19px;
+  border-color: #ffffff;
+}
+button:hover{
+ background: #000;
+}
+.part{
+  font-family:'Times New Roman';
+  background-color: #fde1a5ff;
+  height: 5cm;
+  gap: 0px;
+  border-radius: 40px;
+  overflow: ;hidden
+  position: relative;
+  object-fit: contain;
+  margin-top: 10px;
+  color: #000;
+}
+.part h3{
+  text-align: center;
+}
+nav i:hover{
+  background: #444;
+}
+i {
+    font-size: 30px;
+    color: #111111;
+    padding: 0px;
+    margin-right: 12px;
+    border-radius: 23px;
+}
+.desc{
+  text-align: left;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 17px;
+  padding: 2px;
+}
+
+.gif{
+ align-items: center;
+}
+.desc i{
+  color: #000;
+  position: static;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
+}
+footer{
+  background-color: rgba(0,0,0,0.6);
+  padding: 6px;
+  border-radius: 10px;
+  font-family: 'roboto';
+  font-weight: bold;
+  text-align: center;
+  max-height: 30px;
+  height:auto;
+}
+.middle{
+  display:flex;
+  justify-content: center;
+  margin-top: 24px;
+  max-width: 80%;
+  width: auto;
+  gap: 12px;
+  overflow: auto;
+  max-height: 42vh;
+}
+.middle button{
+  background-color: rgb(204, 174, 76) ;
+  color: #ffffff;
+  font-weight: bold;
+  padding:  10px 10px;
+  border-width: 4px;
+  border-radius: 16px;
+  width:200px;
+  border-color: #fff;
+  height:60px;
+  font-size: 16px;
+  margin-top: 50px;
+}
+.middle button:hover{
+  background: #000;
+  border-color: #fff;
+}
+.middle p{
+  width: 60%;
+  font-family: 'lato';
+}
+.middle img{
+  height: 200px;
+  max-width: 30%;
+  width: auto;
+  border-radius: 20px;
+}
+.body{
+  padding: 12px;
+}
+.leash{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+.thumb{
+  background: rgba(253, 249, 249, 0.678);
+  width: 250px;
+  padding: 10px;
+  text-align: center;
+  border-radius: 17px;
+}
+.thumb img{
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.kiss{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+}
+.group{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 60%;
+  border-radius: 13px;
+  width: auto;
+  margin-top: 10px;
+  padding: 10px;
+}
+.group img{
+  max-width: 30%;
+  border-radius: 12px;
+  width: 150px;
+  height: auto;
+  flex-shrink: 0;
+}
+.group p{
+  font-size: auto;
+  padding: 15px;
+  background: rgba(0,0,0,0.5);
+  overflow: hidden;
+  border-radius:13px;
+  max-height: 50vh;
+  height: auto;
+}
+</style>
+<body>
+  <header>
+   <nav>
+      <!-- icons from font awsome -->
+      <a href="contact.html" title='Contact'><i class="fa-solid fa-address-book"></i></a>
+      <a href="store.html" title="Store"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="account.html" title='Account'><i class="fa-solid fa-user"></i></a>
+      <a href="about.html" title='About'><i class="fa-solid fa-circle-info"></i></a>
+      <a href="login.html" title="Logout"><i class="fa-solid fa-circle-arrow-left"></i></a>
+   </nav>
+  </header>
+  <!-- hero section(top section of website)-->
+   <section class="hero">
+      <div class="top" >
+         <h2>Welcome To Our Fashion Hall<h2>
+         <h1>A PLACE OF BEAUTY AND ELEGANCE<h1>
+      <div>
+      <div class="flex">  
+         <div class="writeup">
+            <h3>We offer wide scale service on tailoring the right and pefect attire for you. With large proximity experience on satisfying customers need, we are your best choice for designing any attire for your wardrobe.</h3>
+            <h3>We deal on all kinds of wears, ranging from formal wears, street wears, to cultural wears. any style you need, be it suits, senator-wears, agbada, vintage, jeans, we've got you covered.</h3>
+         </div>
+         <div class="img">
+            <img src="https://i.pinimg.com/1200x/88/f1/ea/88f1ea852621f1e1f9c0f2d600a876f6.jpg" title="a fashion image" alt="a fashion image">
+            <img src="https://i.pinimg.com/736x/aa/de/fa/aadefae392e8435c2ea4013201bf73e6.jpg" title="a fashion image" alt="a fashion image">
+            <div class="left">
+              <!--Buttons connecting to other pages with javascript-->
+                <div class="button">
+                <!-- Button 1 HTML Code -->
+                <button type="button" onclick="navigateButton1()">Contact Us Now</button>
+                <!-- Button 2 HTML Code -->
+                <button type="button" onclick="navigateButton2()">Order Now</button>
+                </div>
+                <p>Experience Upmost Beauty And Confidence</p>
+            </div>
+          </div>
+   </section>
+   <!-- main section of the webpage, i.e below the hero section-->
+   <section class="main">
+       <div class="part">
+          <h3>WHAT MAKES US SPECIAL<h3>
+
+           <!--Description of what the company-->
+           <div class="desc">
+              <div class="gif">
+                 <i class="fa-regular fa-smile"></i>
+                 <p>We are always ready to receive your order and satisfy your taste and style. Improving your look is our priority as well as making you look the best in any occassion.</p>
+              </div>
+              <div class="gif">
+                <i class="fa-solid fa-plane-circle-check"></i>
+                <p>We deliver worldwide, your location dose'nt stop us from doing business wih you.</p>
+              </div>
+              <div class="gif">
+                <i class="fa-regular fa-thumbs-up"></i>
+                <p>We offer the best services, our professionally skilled fashion designers are always ready to meet up  your needs and requirement.
+              </div>
+           </div>
+       </div>
+       <!--more like the body of the webpage-->
+       <div class="body">
+          <div class="middle">
+                <img src="https://i.pinimg.com/1200x/7e/79/9a/7e799aaa1554c9f01117c406ad28d4f4.jpg">
+                <img src="https://i.pinimg.com/736x/7a/17/ba/7a17bae1a98706c24e929b26be0d0ad6.jpg">
+                <p>Our fashion company is dedicated to crafting suits with exceptional precision, quality, and style. Each piece is designed to combine modern sophistication with timeless tailoring, ensuring a perfect fit for every client. From premium fabrics to hand-finished details, our suits are created with care and expertise, reflecting our commitment to excellence. Whether for business, formal occasions, or personal expression, our designs deliver confidence, comfort, and enduring elegance.</p>
+                <button type="button" onclick="navigateButton3()" class="shift">View Now</button>
+          </div>
+          <div class="leash">
+              <div class="thumb">
+                <img src="https://i.pinimg.com/1200x/d2/b5/07/d2b507c13288abe8fc2e091b183f72ae.jpg">
+                <p type="text" onclick="navigateText1()">Classic Agbada <br /> N150,000</p>
+              </div>
+              <div class="thumb">
+                <img src="https://i.pinimg.com/736x/23/a6/3e/23a63eede84cbf5aafee541bcc520b35.jpg">
+                <p type="text" onclick="navigateText1()">Classic Senator Wear<br /> N50,000</p>
+              </div>
+              <div class='thumb'>
+                <img src="https://i.pinimg.com/736x/69/e8/30/69e8304b2c0c661321518457d2ef8ad8.jpg">
+                <p type="text" onclick="navigateText1()">Classic Jeans Wear<br />N45,000</p>
+              </div>
+              <div class='thumb'>
+                <img src="https://i.pinimg.com/1200x/cc/5e/3a/cc5e3a865d49327aad7a6936d1c157ee.jpg">
+                <p type="text" onclick="navigateText1()">Handmade Customized Suits <br />N180,000</p>
+              </div>
+            </div>
+            <div class="kiss">
+              <div class='group'>
+                 <p>Our fashion company crafts attires for every event, from formal gatherings to casual celebrations. With attention to detail and quality fabrics, each piece combines elegance, comfort, and style, ensuring every wearer feels confident. By understanding the needs of different occasions, our collections deliver both sophistication and practicality.</p> 
+                 <img src="https://i.pinimg.com/1200x/85/9f/dd/859fdd01ebd8dc51d98acf318b3ab83c.jpg">
+                 <img src="https://i.pinimg.com/736x/2d/88/e9/2d88e903d5432d879f732cfb8692e5c1.jpg">
+              </div>
+            </div>
+        </div>
+   </section>
+   <footer>Unlock Your Elegance And Beauty With Our Fabulous Styles And Services</footer>
+</body>
+ <script>
+        function navigateButton1() {
+            window.location.href = 'contact.html'; 
+        }
+        function navigateButton2() {
+            window.location.href = 'store.html'; 
+        }
+        function navigateButton3() {
+            window.location.href = 'store.html';
+        }
+        function navigateText1() {
+          window.location.href = "store.html";
+        }
+ </script>

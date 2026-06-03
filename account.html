@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Management Page</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+           
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  max-width: fit-content;
+  width: auto;
+  background: #fff;
+  color: #000;
+}
+
+/* Hamburger Icon */
+.hamburger {
+  position: relative;
+  top: 0px;
+  left: 10px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+.hamburger div {
+  width: 30px;
+  height: 4px;
+  background-color: #0a0a0a;
+  margin: 6px 0;
+  transition: all 0.3s ease;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px; /* Hidden by default */
+  width: 250px;
+  height: 100%;
+  background: rgba(0,0,0,0.79);
+  color: #fff;
+  transition: left 0.6s ease;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li a {
+  color: #fff;
+  font-size: 19px;
+  text-decoration: none;
+  display: block;
+  padding: 15px 25px;
+  font-weight: bold;
+}
+
+.sidebar ul li a:hover{
+  background: #616060;
+}
+
+.sidebar i{
+  font-size: 25px;
+}
+
+.sidebar.active {
+  left: 0; /* Show sidebar */
+}
+
+/* Optional: Hamburger animation when active */
+.hamburger.active div:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active div:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active div:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+.top{
+  align-items: center;
+  text-align: center;
+  min-height: 1cm;
+  padding: 8px;
+ }
+</style>
+<body>
+    <section>
+        <div class="hamburger" id="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="sidebar" id="sidebar">
+            <ul>
+                <li>
+                     <a href="home.html"><i class="fas fa-home"></i> Home</a>
+                </li>
+                <li>
+                    <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+                </li>
+                <li>
+                    <a href="store.html"><i class="fas fa-shopping-cart"></i> Store</a>
+                </li>
+                <li>
+                    <a href="contact.html"><i class="fas fa-address-book"></i> Contact</a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <section class="top">
+      <h1>Account Management</h1>
+    </section>
+</body>
+<script>
+    const hamburger = document.getElementById('hamburger');
+const sidebar = document.getElementById('sidebar');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  sidebar.classList.toggle('active');
+});
+</script>
