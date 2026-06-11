@@ -9,35 +9,55 @@
 </head>
 <style>
 body{
-  background: rgb(0, 0, 0);
+  background: rgb(255, 255, 255);
   font-family: 'Times New Roman', Times, serif;
   color: #fcf8f8;
   font-weight: bold;
-  width: fit-content;
-  position: absolute;
+  width: 100%;
+  position: relative;
 }
 nav{
-  border-radius: 18px;
+  top: 0;
+  left: 0;
+  border-radius: 0px;
   margin-bottom: 7px;
-  background-color: #f5efef;
+  background-color: #000000;
   padding: 3px;
   display: flex;
-  justify-content: right;
+  justify-content: center;
   align-items: center;
   gap: 70px;
-  position: static;
+  position: fixed;
+  width: 100%;
 }
-
+nav a{
+  text-decoration: none;
+  font-size: 16px;
+  color: #ffffff;
+  padding: 3px;
+  border-radius: 12px;
+  font-family: 'Times New Roman';
+}
+nav a:hover{
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 20px;
+}
 nav i{
   padding: 5px;
   font-size: 27px;
+  color: #fff
 }
-.hero{
+
+nav i:hover{
+  color: #000000;
+}
+#hero{
   background: rgba(0,0,0,0.25)
-            url("https://i.pinimg.com/1200x/d8/20/68/d8206835e100174a6affd66aa0c52f34.jpg");
+            url("https://imgur.com/a/IA1K763");
   padding: 10px 5px;
   width: 100%;
-  margin-top: 2px;
+  margin-top: 1.2cm;
   margin-right: 0px;
   height: 62vh;
   background-repeat: no-repeat;
@@ -46,13 +66,14 @@ nav i{
   color: #ffffff;
   overflow: hidden;
   object-fit: contain;
-  position: relative;
+ 
 } 
 .flex{
   font-size: 20px;
   display:flex;
   justify-content: center;
-  height: 300px;
+  height: auto;
+  align-items: center;
   width: 100%;
 }
 .writeup{
@@ -120,10 +141,7 @@ button:hover{
   color: #000;
 }
 .part h3{
-  text-align: center;
-}
-nav i:hover{
-  background: #444;
+
 }
 i {
     font-size: 30px;
@@ -180,7 +198,7 @@ footer{
   border-width: 4px;
   border-radius: 16px;
   width:200px;
-  border-color: #fff;
+  border-color: #000000;
   height:60px;
   font-size: 16px;
   margin-top: 50px;
@@ -192,6 +210,7 @@ footer{
 .middle p{
   width: 60%;
   font-family: 'lato';
+  color: #000;
 }
 .middle img{
   height: 200px;
@@ -209,7 +228,7 @@ footer{
   margin-top: 12px;
 }
 .thumb{
-  background: rgba(253, 249, 249, 0.678);
+  background: rgba(0, 0, 0, 0.678);
   width: 250px;
   padding: 10px;
   text-align: center;
@@ -252,20 +271,63 @@ footer{
   max-height: 50vh;
   height: auto;
 }
+
+@media all and (max-width: 800px){
+  .hero{
+    width: 100%;
+    max-height: 80vh;
+    padding: 10px 5px;
+    margin-top: 1.2cm;
+    margin-right: 0px;
+    height: 62vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: #ffffff;
+    overflow: hidden;
+    object-fit: contain;
+  }
+
+  .flex{
+    height: auto;
+    font-size: 20px;
+    display:flex;
+    justify-content: center;
+    height: 300px;
+    width: 100%;
+  }
+  .writeup{
+    max-width: 90%;
+    width: auto;
+    max-height: auto;
+  }
+  .img{
+    height: auto;
+    min-width: auto;
+    margin-top: 10px;
+  }
+  .img img{
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 </style>
 <body>
   <header>
    <nav>
       <!-- icons from font awsome -->
-      <a href="contact.html" title='Contact'><i class="fa-solid fa-address-book"></i></a>
-      <a href="store.html" title="Store"><i class="fa-solid fa-cart-shopping"></i></a>
-      <a href="account.html" title='Account'><i class="fa-solid fa-user"></i></a>
-      <a href="about.html" title='About'><i class="fa-solid fa-circle-info"></i></a>
-      <a href="login.html" title="Logout"><i class="fa-solid fa-circle-arrow-left"></i></a>
+      <a href="contact.html" title='Contact'><i class="fa-solid fa-address-book"></i>Contact</a>
+      <a href="store.html" title="Store"><i class="fa-solid fa-cart-shopping"></i>Shop</a>
+      <a href="account.html" title='Account'><i class="fa-solid fa-user"></i>Account</a>
+      <a href="about.html" title='About'><i class="fa-solid fa-circle-info"></i>About</a>
+      <a href="login.html" title="Logout"><i class="fa-solid fa-circle-arrow-left"></i>Logout</a>
    </nav>
   </header>
   <!-- hero section(top section of website)-->
-   <section class="hero">
+   <section id="hero">
       <div class="top" >
          <h2>Welcome To Our Fashion Hall<h2>
          <h1>A PLACE OF BEAUTY AND ELEGANCE<h1>

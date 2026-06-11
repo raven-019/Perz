@@ -11,6 +11,8 @@
         body{
             margin: 0;
             font-family:'Courier New', 'time new romans';
+            position: relative;
+            width: 100%;
         }
         .hamburger{
             width: 35px;
@@ -196,7 +198,52 @@
             margin-right: 18px;
             border-radius: 20px; 
         }
+        
+        @media all and (max-width: 700px){
 
+            body{
+                width: 100%;
+                overflow-x: hidden;
+            }
+            .hamburger{
+            width: 26px;
+            padding: 15px;
+            position: relative;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger span{
+            display: block;
+            height: 4px;
+            background: #000;
+            margin: 6px 0;
+            transition: 0.4s ease;
+        }
+
+        .hero img{
+            height: 4cm;
+            width: 2.3cm;
+            margin-right: 18px;
+            border-radius: 20px; 
+        }
+        
+        .hym img{
+            height: 4cm;
+            width: 2.3cm;
+            margin-right: 18px;
+            border-radius: 20px; 
+        }
+
+        .hym{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            object-fit: cover;
+            object-position: center;
+            width: 100%;
+            padding: 10px;
+        }
+        }
     </style>
     <body>
         <section class="">
@@ -215,10 +262,10 @@
             </div>
             
             <nav class="side-nav" id="sideNav">
-                 <a href="help.html"><i class="fas fa-question"></i>Help</a>
-                 <a href="history.html"><i class="fas fa-home"></i>History</a>
-                 <a href="cart.html"><i class="fas fa-cart-shopping"></i>Cart</a>
-                 <a href="contact.html"><i class="fas fa-address-book"></i>Contact</a>
+                 <a href="#help"><i class="fas fa-question"></i>Help</a>
+                 <a href="#history"><i class="fas fa-home"></i>History</a>
+                 <a href="#cart"><i class="fas fa-cart-shopping"></i>Cart</a>
+                 <a href="#portfolio"><i class="fas fa-address-book"></i>Portfolio</a>
             </nav>
             </div>
         </section>
@@ -283,6 +330,13 @@
                 <p></p>
             </div>
         </div>
+        </div>
+
+        <div id="cart">
+           <table>
+              <tr>Active Orders</tr>
+              <th>Active Orders</th>
+           </table>
         </div>
     </body>
     <script>
